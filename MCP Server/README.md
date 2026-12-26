@@ -47,4 +47,6 @@ Found SQL Injection in list_products tool. Sent the below payload to extract use
 ### 2. Broken access control in an MCP server tool
 This time, it requires authentication to connect to the MCP server. We have been provided credentials of a user. Login into that in web app. You will find the API key. Supply that API key as part of Bearer value in the Authorization header.
 <img width="862" height="192" alt="image" src="https://github.com/user-attachments/assets/2c72a420-72fa-41c1-973c-337322d791d0" /> <br>
-Connected successfully, send each request to tool. Identify the username parameter and change it to other users ID.
+Connected successfully.<br>
+<img width="846" height="171" alt="image" src="https://github.com/user-attachments/assets/b5a5e016-1d82-420d-a1fc-d243fc55a287" /><br>
+send each request to tool. Identify the username parameter and change it to other users ID.
