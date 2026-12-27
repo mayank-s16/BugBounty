@@ -81,3 +81,7 @@ Now call this method and you delete any user by passing username as parameter.
   }
 }
 ```
+### 4. MCP server authentication fails open
+Some MCP servers accept more than one kind of credential. For example, a server might accept its own API keys and also OAuth tokens issued for another service. If the server can't validate a token and falls back to a default identity instead of rejecting the request, it fails open.
+
+To test for this, send three requests: one with no token, one with a valid token, and one with a token that is well-formed but invalid. In our case, we could call any tool with any arbitrary API key of same length.
