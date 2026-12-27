@@ -90,7 +90,8 @@ Versions of the specification that use Mcp-Session-Id state that servers must no
 If the server generates session IDs that are predictable, such as sequential numbers, you may be able to guess another user's session ID. You can then act as that user without knowing their token. In our case it was predictable.
 ### 6. MCP OAuth account takeover via dynamic client registration
 The steps are:
-* Registering a client with the name that was already existed so that consent screen can skipped when share PoC to victim.
+* Send a tools/list request to /mcp without a token. Notice that the 401 response includes a WWW-Authenticate header that points to /.well-known/oauth-protected-resource Browse it and collect the information about register, token and other endpoints.
+* Register a client with the name that was already existed so that consent screen can skipped when share PoC to victim.
 ```json
 {
   "client_name": "Shop Assistant",
